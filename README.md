@@ -1,134 +1,82 @@
 # 🐍 Python Programming Winter Internship
 
-## Yuva Intern | Weekly Practical Assignments
+### Yuva Intern | Weekly Practical Assignments
 
-Welcome to my Python Programming Winter Internship repository! This repository contains the Python programs, practical exercises and learning activities completed during my internship at **Yuva Intern**.
+Welcome to my Python Programming Winter Internship repository! This repository contains the programs, practical assignments and learning activities completed during my internship at **Yuva Intern**.
 
-The main purpose of this repository is to document my learning journey in Python programming, practise fundamental programming concepts and develop problem-solving skills through hands-on exercises.
+Throughout this internship, I am learning Python programming through hands-on exercises, developing small applications and improving my logical thinking and problem-solving skills.
 
 ---
 
 ## 👩‍💻 About Me
 
-**Name:** G. Akshitha Reddy  
-**Internship:** Python Programming Winter Internship  
-**Platform:** Yuva Intern  
-**Programming Language:** Python 3  
-**Development Environment:** Google Colab  
+| Details | Information |
+|---|---|
+| Name | G. Akshitha Reddy |
+| Internship | Python Programming Winter Internship |
+| Platform | Yuva Intern |
+| Programming Language | Python 3 |
+| Development Environment | Google Colab |
+| Code Repository | GitHub |
 
 ---
 
 ## 🎯 Internship Objectives
 
-The main objectives of this internship are:
-
 - Understand Python programming fundamentals.
-- Learn variables, data types and user input.
-- Apply conditional statements and loops.
-- Understand and work with Python lists.
-- Perform arithmetic operations using Python.
-- Develop simple interactive programs.
+- Learn variables, data types and operators.
+- Practise conditional statements and loops.
+- Work with lists and dictionaries.
+- Understand functions and reusable code.
+- Develop interactive Python applications.
 - Improve logical thinking and problem-solving skills.
-- Gain practical experience by implementing Python programs.
 
 ---
 
 # 📚 Week 1 – Python Basics
 
 ### Topics Covered
-
 - Variables and Data Types
-- User Input
-- Integer, Float, String and Boolean
-- If-Else Statements
-- Conditional Statements
+- User Input and Type Conversion
 - Arithmetic Operators
+- Conditional Statements
+- If-Else and If-Elif-Else
 - Basic Error Handling
 
 ### Objective 1: Variables, Data Types and If-Else Statements
 
-**Description:**
+**Description:** Created a program to accept the user's name and age, display different variable types and check voting eligibility.
 
-This program demonstrates how variables are used to store information and how Python supports different data types.
-
-It accepts the user's name and age and uses an if-else statement to check voting eligibility.
-
-**Concepts Used:**
-
-- Variables
-- `input()`
-- `int()`
-- `str`
-- `float`
-- `bool`
-- `if-else`
-
-**Sample Output:**
-
-```text
-Enter your name: Akshitha
-Enter your age: 20
-
-Name: Akshitha
-Age: 20
-Percentage: 85.5
-Is Student: True
-You are eligible to vote.
-```
+**Concepts Used:** Variables, `input()`, `int()`, `float()`, `str`, `bool` and `if-else`.
 
 ### Objective 2: Simple Arithmetic Calculator
 
-**Description:**
-
-A calculator program that accepts two numbers and an arithmetic operator from the user and performs the selected operation.
+**Description:** Developed a calculator that accepts two numbers and an operator to perform arithmetic operations.
 
 **Features:**
+- Addition, subtraction, multiplication and division.
+- Division-by-zero handling.
+- Invalid operator handling.
 
-- Addition (+)
-- Subtraction (-)
-- Multiplication (*)
-- Division (/)
-- Division-by-zero error handling
-- Invalid operator handling
-
-**Concepts Used:**
-
-- User Input
-- Float Data Type
-- Arithmetic Operators
-- If-Elif-Else Statements
-- Conditional Statements
+**Concepts Used:** User Input, Arithmetic Operators and If-Elif-Else Statements.
 
 **Sample Output:**
 
 ```text
 Enter the first number: 6
 Enter the second number: 8
-Enter an operator (+, -, *, /): +
+Enter an operator: +
 Result: 14.0
-```
-
-**Error Handling Example:**
-
-```text
-Enter the first number: 10
-Enter the second number: 0
-Enter an operator (+, -, *, /): /
-Error: Cannot divide by zero.
 ```
 
 ### Objective 3: Student Marks and Grade Calculator
 
-**Description:**
-
-This program accepts marks in five subjects and calculates the total marks, percentage and grade.
+**Description:** Created a program that accepts marks in five subjects and calculates the total, percentage and grade.
 
 **Features:**
-
-- Accepts marks in five subjects.
 - Calculates total marks out of 500.
-- Calculates the percentage.
-- Assigns a grade using conditional statements.
+- Calculates percentage.
+- Assigns grades based on performance.
 
 **Grading Criteria:**
 
@@ -140,51 +88,26 @@ This program accepts marks in five subjects and calculates the total marks, perc
 | 60–69 | D |
 | Below 60 | Fail |
 
-**Sample Output:**
-
-```text
-Total Marks: 440.0 / 500
-Percentage: 88.0 %
-Grade: B
-```
-
-**Concepts Used:**
-
-- Lists
-- For Loop
-- `append()`
-- `sum()`
-- Arithmetic Operations
-- If-Elif-Else Statements
+**Concepts Used:** Lists, `append()`, `sum()`, For Loop and Conditional Statements.
 
 ---
 
 # 🔁 Week 2 – Loops and Lists
 
 ### Topics Covered
-
-- For Loops
-- While Loops
+- For Loops and While Loops
 - Python Lists
 - List Methods
-- Range Function
+- `range()` Function
 - Random Module
-- Conditional Statements
 - Iteration and Repetition
+- Conditional Statements
 
 ### Objective 1: Multiplication Table Using For Loop
 
-**Description:**
+**Description:** Developed a program that accepts a number and generates its multiplication table from 1 to 10.
 
-This program accepts a number from the user and generates its multiplication table from 1 to 10 using a for loop.
-
-**Concepts Used:**
-
-- User Input
-- Integer Conversion
-- For Loop
-- `range()`
-- Multiplication Operator
+**Concepts Used:** For Loop, `range()`, User Input and Arithmetic Operations.
 
 **Sample Output:**
 
@@ -194,37 +117,21 @@ Enter a number: 5
 5 x 1 = 5
 5 x 2 = 10
 5 x 3 = 15
-5 x 4 = 20
-5 x 5 = 25
-5 x 6 = 30
-5 x 7 = 35
-5 x 8 = 40
-5 x 9 = 45
+...
 5 x 10 = 50
 ```
 
 ### Objective 2: Student Marks Management Using Lists
 
-**Description:**
-
-This program stores the names and marks of ten students in separate Python lists and calculates their academic performance.
+**Description:** Created a program to store the names and marks of ten students and analyse their academic performance.
 
 **Features:**
-
-- Stores ten student names and marks.
-- Identifies the topper.
+- Identifies the highest scorer.
 - Identifies the lowest scorer.
 - Calculates the class average.
 - Counts students scoring above average.
 
-**Python Functions Used:**
-
-- `append()`
-- `max()`
-- `min()`
-- `sum()`
-- `len()`
-- `index()`
+**Python Functions Used:** `append()`, `max()`, `min()`, `sum()`, `len()` and `index()`.
 
 **Sample Test Data:**
 
@@ -241,7 +148,7 @@ This program stores the names and marks of ten students in separate Python lists
 | Arjun | 65 |
 | Divya | 92 |
 
-**Expected Output Summary:**
+**Output Summary:**
 
 ```text
 Topper: Priya
@@ -251,53 +158,106 @@ Lowest Scorer: Ravi
 Lowest Marks: 60
 
 Class Average: 80.0
-Students above average: 5
+Students above average: 4
 ```
 
 ### Objective 3: Guess the Number Game Using While Loop
 
-**Description:**
-
-A simple interactive number-guessing game in which the computer generates a random number between 1 and 100.
-
-The player repeatedly enters guesses until the correct number is identified.
+**Description:** Developed an interactive guessing game where the computer generates a random number between 1 and 100.
 
 **Features:**
-
 - Generates a random number.
-- Accepts guesses from the player.
-- Displays "Too high" when the guess is greater than the secret number.
-- Displays "Too low" when the guess is smaller.
-- Counts the total number of attempts.
+- Provides Too High or Too Low hints.
+- Counts the number of attempts.
 - Ends when the correct number is guessed.
 
-**Concepts Used:**
+**Concepts Used:** `random.randint()`, While Loop, If-Elif-Else, Attempt Counter and `break`.
 
-- `random` Module
-- `random.randint()`
-- While Loop
-- If-Elif-Else Statements
-- Attempt Counter
-- `break`
+---
 
-**Sample Output:**
+# 🧩 Week 3 – Functions and Dictionaries
 
-```text
-Welcome to Guess the Number Game!
-Guess a number between 1 and 100.
+### Topics Covered
+- Python Functions
+- Function Definition and Calling
+- Parameters and Arguments
+- Return Statement
+- Dictionaries and Key-Value Pairs
+- Dictionary Operations
+- String Methods
+- Menu-Driven Programs
+- Word Frequency Counting
 
-Enter your guess: 70
-Too high! Try again.
+### Objective 1: Understanding Functions and Dictionaries
 
-Enter your guess: 30
-Too low! Try again.
+**Description:** Learned how functions organise reusable code and how dictionaries store information using key-value pairs.
 
-Enter your guess: 50
-Congratulations! You guessed the number!
-Total attempts: 3
+**Function Example:**
+
+```python
+def greet(name):
+    return "Hello " + name
+
+print(greet("Akshitha"))
 ```
 
-*Note: The secret number and number of attempts will vary each time the game is executed.*
+**Output:** `Hello Akshitha`
+
+**Dictionary Example:**
+
+```python
+student = {"name": "Akshitha", "course": "CSE"}
+print(student["name"])
+```
+
+**Output:** `Akshitha`
+
+### Objective 2: Phone Book Application Using Dictionary and Functions
+
+**Description:** Developed a menu-driven phone book application to manage contact details using a Python dictionary.
+
+**Features:**
+- Add a new contact.
+- Search for an existing contact.
+- Update a phone number.
+- Delete a contact.
+- Repeat the menu until Exit is selected.
+
+**Functions Implemented:**
+
+| Function | Purpose |
+|---|---|
+| `add_contact()` | Adds a contact |
+| `search_contact()` | Searches for a contact |
+| `update_contact()` | Updates a phone number |
+| `delete_contact()` | Deletes a contact |
+
+**Concepts Used:** Functions, Dictionaries, `while True`, `if-elif-else`, `lower()`, `strip()`, `in` and `break`.
+
+### Objective 3: Sentence Analyzer Using Functions and Dictionaries
+
+**Description:** Created a function that accepts a sentence and returns the total number of words, the longest word and the frequency of each word.
+
+**Sample Input:**
+
+```text
+Python is easy and Python is powerful
+```
+
+**Output:**
+
+```text
+Total words: 7
+Longest word: powerful
+
+Word frequency:
+{'python': 2, 'is': 2, 'easy': 1,
+ 'and': 1, 'powerful': 1}
+```
+
+**Concepts Used:** Functions, Dictionaries, `split()`, `lower()`, `len()`, `max()` and For Loop.
+
+**Learning Observation:** Understood how dictionaries can count repeated words and how string methods help process sentence data.
 
 ---
 
@@ -306,21 +266,9 @@ Total attempts: 3
 | Technology | Purpose |
 |---|---|
 | Python 3 | Programming language |
-| Google Colab | Writing and executing Python programs |
-| GitHub | Code storage and version control |
+| Google Colab | Writing and executing programs |
 | Jupyter Notebook | Organising practical exercises |
-
----
-
-## ▶️ How to Run the Programs
-
-1. Clone or download this GitHub repository.
-2. Open the `.ipynb` notebook files using Google Colab.
-3. Run each code cell individually.
-4. Enter the required input values.
-5. Observe and verify the outputs.
-
-**Google Colab:** https://colab.research.google.com/
+| GitHub | Code storage and version control |
 
 ---
 
@@ -332,41 +280,50 @@ python-basics/
 ├── README.md
 │
 ├── Week1_Python_Basics.ipynb
-│
 ├── Week_2_Loops_and_Lists.ipynb
+├── Week3_Functions_and_Dictionaries.ipynb
 │
 ├── WEEK 1 – PYTHON BASICS.docx
-│
-└── Week 2 - Python Programming.docx
+├── Week 2 - Python Programming.docx
+└── Week 3 - Functions and Dictionaries.docx
 ```
 
-*The repository contains the weekly notebooks and internship reports. File names may vary slightly from the names shown above.*
+*The repository contains weekly Python notebooks and internship reports.*
+
+---
+
+## ▶️ How to Run the Programs
+
+1. Clone or download this repository.
+2. Open the required `.ipynb` notebook in Google Colab.
+3. Run the code cells individually or use Run All.
+4. Enter the required inputs.
+5. Observe the output and test different cases.
+
+**Google Colab:** https://colab.research.google.com/
 
 ---
 
 ## 📖 Learning Outcomes
 
-Through these practical assignments, I gained experience in:
+Through these weekly assignments, I gained practical experience in:
 
-- Understanding Python syntax and programming fundamentals.
-- Working with variables and different data types.
-- Accepting and processing user input.
-- Applying conditional statements for decision-making.
-- Performing mathematical operations.
-- Using for and while loops.
-- Storing and managing information using lists.
-- Applying built-in Python functions.
-- Developing interactive programs.
-- Identifying and handling basic programming errors.
-- Executing programs and checking their outputs using Google Colab.
-- Maintaining and organising programming work using GitHub.
+- Python fundamentals, variables and data types.
+- Operators and conditional statements.
+- Loops and list operations.
+- Functions, parameters and return values.
+- Dictionaries and key-value operations.
+- String processing and word frequency counting.
+- Developing interactive applications.
+- Testing and debugging Python programs.
+- Using Google Colab and GitHub for practical work.
 
 ---
 
 ## 🔗 Useful Resources
 
-- [Official Python Documentation](https://docs.python.org/3/)
-- [Python Tutorial – Introduction](https://docs.python.org/3/tutorial/introduction.html)
+- [Python Official Documentation](https://docs.python.org/3/)
+- [Python Tutorial](https://docs.python.org/3/tutorial/)
 - [Google Colab](https://colab.research.google.com/)
 - [GitHub Documentation](https://docs.github.com/)
 
@@ -383,4 +340,4 @@ Yuva Intern
 
 ⭐ Thank you for visiting my repository!
 
-This repository represents my learning progress and practical experience in Python programming during my internship.
+This repository documents my learning journey, weekly assignments and practical progress in Python programming.
